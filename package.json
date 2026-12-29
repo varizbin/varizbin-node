@@ -1,0 +1,23 @@
+{
+  "name": "varizbin-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "description": "Official Node.js SDK for Varizbin — automated card-to-card payment verification for Telegram and Bale bots.",
+  "homepage": "https://varizbin.ir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/varizbin/varizbin-node.git"
+  },
+  "keywords": ["varizbin", "telegram", "bale", "payment", "card-to-card", "iran", "sdk"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test_sdk.mjs"
+  }
+}
